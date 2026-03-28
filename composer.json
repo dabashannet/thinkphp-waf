@@ -1,0 +1,21 @@
+{
+    "name": "dabashan/bt-thinkphp-waf",
+    "description": "大巴山宝塔WAF - ThinkPHP防护中间件",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "四川大巴山网络科技有限公司",
+            "homepage": "https://www.dabashan.cc"
+        }
+    ],
+    "require": {
+        "php": ">=7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dabashan\\BtThinkphpWaf\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
