@@ -106,6 +106,7 @@ return [
 | ThinkPHP 5.0 | ✅ |
 | ThinkPHP 5.1 | ✅ |
 | ThinkPHP 6.x | ✅ |
+
 | PHP 7.2+     | ✅ |
 | PHP 8.x      | ✅ |
 
