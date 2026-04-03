@@ -5,17 +5,22 @@ namespace Dabashan\BtThinkphpWaf;
 
 /**
  * DbswafMiddleware - 纯遥测中间件
- * 兼容 ThinkPHP 5.x 和 6.x
+ * 兼容 ThinkPHP 6.x / 8.x
  *
  * 安装方式：
- *   TP5: 将类名加入 application/http.php 的 $middleware 数组
- *   TP6: 将类名加入 app/middleware.php 数组
+ *   TP6/TP8: 将类名加入 app/middleware.php 全局中间件数组
+ *   示例：\Dabashan\BtThinkphpWaf\DbswafMiddleware::class
  *
  * 职责（仅遥测，不拦截）：
  *   1. 始终放行所有请求（实际防护由 Nginx access_by_lua 层承担）
  *   2. 收集请求遥测数据（时间、IP、URI、方法、状态码、响应时间）
  *   3. 异常行为标记（仅记录，不拦截）
  *   4. 内存缓冲批量写入减少文件 IO
+ *
+ * TP8 兼容说明：
+ *   - handle($request, \Closure $next) 签名在 TP6/TP8 均适用
+ *   - pathinfo() 在 TP6/TP8 Request 中均可用
+ *   - Response::getCode() 在 TP6/TP8 均可用
  */
 class DbswafMiddleware
 {

@@ -3,8 +3,8 @@
  * dbswaf WAF 插件 - ThinkPHP 集成配置（纯遥测模式）
  *
  * 此文件应放置于 ThinkPHP 项目的 config/ 目录下：
- *   TP5: application/extra/dbswaf.php（或 config/dbswaf.php）
  *   TP6: config/dbswaf.php
+ *   TP8: config/dbswaf.php
  *
  * 注意：此包仅做遥测数据收集，实际防护由 Nginx Lua 层（dbswaf）承担。
  */

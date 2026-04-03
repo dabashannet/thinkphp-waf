@@ -5,13 +5,17 @@ namespace Dabashan\BtThinkphpWaf;
 
 /**
  * DbswafMonitor - 纯遥测监控中间件
- * 兼容 ThinkPHP 5.x 和 6.x
+ * 兼容 ThinkPHP 6.x / 8.x
  *
  * 职责（仅遥测，不拦截）：
  *   - 记录每次请求的基本信息（响应时间、状态码、内存峰值）
  *   - 统计慢请求并写入慢日志
  *   - 收集异常请求信息供安全分析（仅记录，不封禁）
  *   - 供宝塔 WAF 面板展示流量趋势
+ *
+ * 安装方式：
+ *   TP6/TP8: 将类名加入 app/middleware.php 全局中间件数组
+ *   示例：\Dabashan\BtThinkphpWaf\DbswafMonitor::class
  */
 class DbswafMonitor
 {
